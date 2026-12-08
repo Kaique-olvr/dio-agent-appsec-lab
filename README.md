@@ -57,6 +57,7 @@ Fale naturalmente, com as suas palavras. Nas primeiras vezes, vale usar um dos [
 | [Pesquisa na web](skills/web-search/SKILL.md) | Responde dúvidas atuais (versões, lançamentos, mercado) com fontes citadas | "Qual a versão estável do Node hoje?" |
 | [Revisão de portfólio](skills/portfolio-review/SKILL.md) | Dá feedback sobre o seu portfólio e GitHub antes de buscar vagas | "O que falta no meu GitHub para uma vaga júnior?" |
 | [Caminho AI Builder](skills/ai-builder-path/SKILL.md) | Ajuda você a escolher o próximo passo na Carreira AI Builder | "Qual Formação AI Builder combina comigo?" |
+| [Análise de vulnerabilidades](skills/vulnerability-analysis/SKILL.md) | Analisa falhas de segurança por contexto, avalia impacto, probabilidade e severidade, e orienta a correção defensiva | "Analise o arquivo e procure por vulnerabilidades que poderiam ser exploradas, e como podemos mitigar esses problemas" |
 
 A pesquisa na web usa a busca do seu harness. Se ele não tiver busca própria, veja [como conectar o You.com](docs/youcom-mcp.md), que tem uma opção gratuita.
 
@@ -101,6 +102,17 @@ Quero escolher meu próximo passo na Carreira AI Builder.
 - O que quero construir com IA: [ex: um produto para o meu negócio, um software, agentes que automatizam processos, ainda não sei]
 - Minha experiência com programação: [nenhuma, o básico, trabalho com desenvolvimento]
 - Meu objetivo: [ex: mudar de carreira, tirar uma ideia do papel]
+```
+
+**Análise de Vulnerabilidades**
+
+```
+Atue como especialista em AppSec e analise o cenário ou código abaixo com foco defensivo:
+- Contexto do ambiente: [ex: laboratório isolado, desenvolvimento, homologação, produção]
+- Componente e exposição: [ex: app.py local, API interna, servidor Ubuntu de teste exposto na internet]
+- Código, configuração ou cenário: [cole o código, trecho de configuração ou descreva a situação]
+- O que você quer avaliar: [ex: possíveis falhas, impacto/probabilidade/severidade, como mitigar e validar]
+Pergunte o contexto que faltar antes de sugerir comandos ou mudanças, e guie a correção sem entregar resposta pronta sem explicação.
 ```
 
 ---
